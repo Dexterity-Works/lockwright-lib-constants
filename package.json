@@ -11,8 +11,15 @@
     "test": "node --test src/constants/*.test.js"
   },
   "devDependencies": {
-    "@tetherto/tether-dev-docs": "github:Dexterity-Works/tether-dev-docs",
+    "@typescript-eslint/eslint-plugin": "8.59.4",
+    "@typescript-eslint/parser": "8.59.4",
     "eslint": "^9.39.4",
-    "husky": "^9.1.7"
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-prettier": "5.5.5",
+    "eslint-plugin-react": "7.37.5",
+    "globals": "17.6.0",
+    "husky": "^9.1.7",
+    "prettier": "3.8.3"
   }
 }
